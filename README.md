@@ -4,7 +4,7 @@ A romantic New Year 2027 surprise website crafted with love for Madam Jiii — f
 
 ## Live
 
-Deployed on Vercel (link added after deployment).
+**https://madam-ji-alpha.vercel.app/**
 
 ## Tech
 
@@ -15,3 +15,5 @@ npx serve .
 # or
 python3 -m http.server 8000
 ```
+
+Deployed on Vercel from the `main` branch of this repository.
